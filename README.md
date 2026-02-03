@@ -1,3 +1,8 @@
+devops-capstone-project - saravanan kuppusamy
+
+In this Capstone project, we build and deliver a fully functional Customer Accounts microservice.
+We are using the following IBM DevOps Capstome Template.
+
 # DevOps Capstone Template
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
